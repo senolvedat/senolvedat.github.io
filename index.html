@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vedat Senol, Ph.D. — Multidomain Modeling &amp; Simulation Expert</title>
-  <meta name="description" content="Multidomain modeling and simulation expert. Physics-based Modelica simulation of structural, energy, oil &amp; gas, and dynamic systems — predicting how complex systems behave and fail before hardware is built.">
+  <title>Vedat Senol, Ph.D. - Multidomain Modeling &amp; Simulation Expert</title>
+  <meta name="description" content="Multidomain modeling and simulation expert. Physics-based Modelica simulation of structural, energy, oil &amp; gas, and dynamic systems, predicting how complex systems behave and fail before hardware is built.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -41,7 +41,7 @@
       <p class="eyebrow">Multidomain Modeling Expert</p>
       <h1>Vedat Senol, Ph.D.</h1>
       <hr class="stress-rule">
-      <p class="thesis">I model how complex physical systems behave &mdash; and fail &mdash; whether the hardware exists yet or not.</p>
+      <p class="thesis">I model how complex physical systems behave, and fail, whether the hardware exists yet or not.</p>
       <div class="tags">
         <span>Modeling &amp; Simulation</span>
         <span>Control &amp; Calibration</span>
@@ -64,41 +64,47 @@
     </div>
     <div class="expertise-grid">
 
-      <div class="xcard">
+      <a class="xcard" href="#writing" data-area="ctrl">
         <span class="tag">CTRL</span>
         <h3>Control Systems</h3>
-        <p>Optimal and predictive control &mdash; LQR, MPC, state estimation &mdash; keeping systems stable and within limits under disturbance.</p>
-      </div>
+        <p>Optimal and predictive control (LQR, MPC, state estimation) keeping systems stable and within limits under disturbance.</p>
+        <span class="xcard-link">View writings &#8594;</span>
+      </a>
 
-      <div class="xcard">
+      <a class="xcard" href="#writing" data-area="enrg">
         <span class="tag">ENRG</span>
         <h3>Energy</h3>
-        <p>Wind, battery, and thermal energy systems &mdash; pack-level state estimation, storage performance, and power flow under real duty cycles.</p>
-      </div>
+        <p>Wind, battery, and thermal energy systems: pack-level state estimation, storage performance, and power flow under real duty cycles.</p>
+        <span class="xcard-link">View writings &#8594;</span>
+      </a>
 
-      <div class="xcard">
+      <a class="xcard" href="#writing" data-area="og">
         <span class="tag">O&amp;G</span>
         <h3>Oil &amp; Gas</h3>
         <p>Electrical submersible pump modeling, plus mooring and riser mechanics and structural loads on floating platforms.</p>
-      </div>
+        <span class="xcard-link">View writings &#8594;</span>
+      </a>
 
-      <div class="xcard">
+      <a class="xcard" href="#writing" data-area="dyn">
         <span class="tag">DYN</span>
         <h3>Dynamic Systems</h3>
-        <p>Roll-to-roll web handling, rotating machinery, and multibody mechanics &mdash; predicting vibration, contact stress, and resonance.</p>
-      </div>
+        <p>Roll-to-roll web handling, rotating machinery, and multibody mechanics, predicting vibration, contact stress, and resonance.</p>
+        <span class="xcard-link">View writings &#8594;</span>
+      </a>
 
-      <div class="xcard">
+      <a class="xcard" href="#writing" data-area="mod">
         <span class="tag">MOD</span>
         <h3>Multidomain Modeling</h3>
-        <p>Coupled structural, thermal, fluid, and electrical physics in one Modelica/FEM model &mdash; exported as FMUs for co-simulation and digital twins of existing hardware.</p>
-      </div>
+        <p>Coupled structural, thermal, fluid, and electrical physics in one Modelica/FEM model, exported as FMUs for co-simulation and digital twins of existing hardware.</p>
+        <span class="xcard-link">View writings &#8594;</span>
+      </a>
 
-      <div class="xcard">
+      <a class="xcard" href="#writing" data-area="agent">
         <span class="tag">AGENT</span>
         <h3>Agentic Frameworks &amp; Production</h3>
-        <p>LLM agents wrapping simulation tools &mdash; plain-language prompts that run real models, plot results, and ship as deployable apps.</p>
-      </div>
+        <p>LLM agents wrapping simulation tools: plain-language prompts that run real models, plot results, and ship as deployable apps.</p>
+        <span class="xcard-link">View writings &#8594;</span>
+      </a>
 
     </div>
   </div>
@@ -111,60 +117,244 @@
       <p class="eyebrow">Writings</p>
       <h2>Selected technical blogs and posts</h2>
     </div>
-    <div class="writing-grid">
+    <div class="area-filters" role="group" aria-label="Filter writings by expertise area">
+      <button type="button" class="area-btn active" data-area="all" aria-pressed="true">All</button>
+      <button type="button" class="area-btn" data-area="ctrl" aria-pressed="false">CTRL: Control</button>
+      <button type="button" class="area-btn" data-area="enrg" aria-pressed="false">ENRG: Energy</button>
+      <button type="button" class="area-btn" data-area="og" aria-pressed="false">O&amp;G: Offshore</button>
+      <button type="button" class="area-btn" data-area="dyn" aria-pressed="false">DYN: Dynamics</button>
+      <button type="button" class="area-btn" data-area="mod" aria-pressed="false">MOD: Multidomain</button>
+      <button type="button" class="area-btn" data-area="agent" aria-pressed="false">AGENT: Production</button>
+    </div>
+    <div class="writing-groups">
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/r2r-nip-force.png" alt="Roll-to-roll web line with nip force tracking"></div>
+      <details class="writing-group" open>
+        <summary>
+          <span class="group-head">
+            <span class="group-title">StructuralDynamics</span>
+            <span class="group-desc">Earthquake resonance, base isolation, and condensed hospital isolator sweeps &middot; nouseng.co</span>
+          </span>
+          <span class="group-meta"><span>2 posts</span><span class="group-toggle" aria-hidden="true"></span></span>
+        </summary>
+        <div class="writing-grid">
+
+      <article class="wcard" data-areas="dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/sd-circuits-earthquake.png" alt="Series RLC circuit analogy for earthquake structural dynamics"></div>
+        <div class="body">
+          <span class="source-badge">StructuralDynamics Series &middot; Part 1</span>
+          <h3>What Can Electrical Circuits Teach Us About Earthquake Engineering?</h3>
+          <p class="summary">Why one building sways so differently under two earthquakes, and how a series RLC circuit explains resonance and base isolation.</p>
+          <a class="card-link" href="https://nouseng.co/posts/structural-circuits-earthquake/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+      <article class="wcard" data-areas="dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/sd-hospital-isolator.gif" alt="Condensed 27-DOF hospital seismic isolator model"></div>
+        <div class="body">
+          <span class="source-badge">StructuralDynamics Series &middot; Part 2</span>
+          <h3>From 345,000 DOFs to 27: Sweeping 107 Hospital Isolator Types in 3 Hours</h3>
+          <p class="summary">A 27-DOF Modelica model condensed from the ETABS matrices of an eight-storey hospital sweeps 107 catalogue isolator types against TBDY 2018 in around three hours.</p>
+          <a class="card-link" href="https://nouseng.co/posts/hospital-isolator-sweep/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+        </div>
+      </details>
+
+      <details class="writing-group" open>
+        <summary>
+          <span class="group-head">
+            <span class="group-title">MicroDuck</span>
+            <span class="group-desc">Walking robot plant model in Modelica and knee servo fault injection &middot; nouseng.co</span>
+          </span>
+          <span class="group-meta"><span>2 posts</span><span class="group-toggle" aria-hidden="true"></span></span>
+        </summary>
+        <div class="writing-grid">
+
+      <article class="wcard" data-areas="dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/microduck-why-modelica.png" alt="MicroDuck walking robot rebuilt in Modelica"></div>
+        <div class="body">
+          <span class="source-badge">MicroDuck Series &middot; Part 1</span>
+          <h3>Why Rebuild a Walking Robot Duck in Modelica?</h3>
+          <p class="summary">The MicroDuck already walks in MuJoCo. Rebuilding it as a Modelica plant model, verified against MuJoCo, opens the engineering questions a training simulator cannot answer.</p>
+          <a class="card-link" href="https://nouseng.co/libraries/atelier/microduck/why-modelica/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+      <article class="wcard" data-areas="ctrl dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/microduck-servo-faults.gif" alt="MicroDuck robot knee servo fault injection simulation"></div>
+        <div class="body">
+          <span class="source-badge">MicroDuck Series &middot; Part 2</span>
+          <h3>Can a Lame Duck Still Walk?</h3>
+          <p class="summary">Injecting a worn gear, a weak motor, and a dead motor into one knee of the MicroDuck plant model, then lowering supply voltage to find where the trained policy stops walking.</p>
+          <a class="card-link" href="https://nouseng.co/libraries/atelier/microduck/servo-faults/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+        </div>
+      </details>
+
+      <details class="writing-group" open>
+        <summary>
+          <span class="group-head">
+            <span class="group-title">R2RDynamics</span>
+            <span class="group-desc">Roll-to-roll web handling, nip force tracking, and startup edge wrinkling &middot; nouseng.co</span>
+          </span>
+          <span class="group-meta"><span>3 posts</span><span class="group-toggle" aria-hidden="true"></span></span>
+        </summary>
+        <div class="writing-grid">
+
+      <article class="wcard" data-areas="dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/r2r-nip-force.png" alt="Roll-to-roll web line with nip force tracking"></div>
         <div class="body">
           <span class="source-badge">R2RDynamics Series &middot; Part 1</span>
           <h3>More Grip, Better Tracking? Modeling the Tradeoffs</h3>
-          <p class="summary">Modeling how nip load affects slip and web centering in film-winding roll-to-roll lines &mdash; where more grip helps tracking and where it starts working against you.</p>
+          <p class="summary">Modeling how nip load affects slip and web centering in film-winding roll-to-roll lines: where more grip helps tracking and where it starts working against you.</p>
           <a class="card-link" href="https://nouseng.co/posts/nip-force-web-tracking/" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/fowt-mooring.gif" alt="OC4 catenary mooring line simulation"></div>
+      <article class="wcard" data-areas="dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/r2r-release.gif" alt="Roll2RollDynamics Modelica library moving web simulation"></div>
+        <div class="body">
+          <span class="source-badge">R2RDynamics Series &middot; Part 2</span>
+          <h3>Modeling a Moving Web with Roll2RollDynamics</h3>
+          <p class="summary">A tour of Roll2RollDynamics 1.0.0: belt startup, nip loading, drum runout, lateral steering, and idler detachment, with what the library validates and what it does not model.</p>
+          <a class="card-link" href="https://nouseng.co/posts/roll2rolldynamics-release/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+      <article class="wcard" data-areas="ctrl dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/r2r-wrinkling.png" alt="3D wrinkled web span during startup"></div>
+        <div class="body">
+          <span class="source-badge">R2RDynamics Series &middot; Part 3</span>
+          <h3>Flat at Setpoint, Wrinkled at Startup? Predicting Edge Wrinkles</h3>
+          <p class="summary">A yawed idler passes a steady-state wrinkle check, then wrinkles during startup. Evaluating Coman's partial-wrinkling threshold online in Modelica and adding a tension floor keeps the web flat.</p>
+          <a class="card-link" href="https://nouseng.co/posts/wrinkling-tension-floor/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+        </div>
+      </details>
+
+      <details class="writing-group">
+        <summary>
+          <span class="group-head">
+            <span class="group-title">DC2DH: Data Center to District Heating</span>
+            <span class="group-desc">Heat-recovery plant, Modbus digital twin loop, event backbone, and control &middot; nouseng.co</span>
+          </span>
+          <span class="group-meta"><span>4 posts</span><span class="group-toggle" aria-hidden="true"></span></span>
+        </summary>
+        <div class="writing-grid">
+
+      <article class="wcard" data-areas="enrg mod">
+        <div class="thumb"><img loading="lazy" src="art/dc2dh-plant.jpg" alt="Lake Mead bathtub ring illustrating water constraints for data center cooling"></div>
+        <div class="body">
+          <span class="source-badge">DC2DH Series &middot; Part 1</span>
+          <h3>Why Stockholm, Not Arizona: Where AI Waste Heat Has a Buyer</h3>
+          <p class="summary">Modeling a data-center heat-recovery plant in Modelica and testing district-heating delivery over a Stockholm weather year.</p>
+          <a class="card-link" href="https://nouseng.co/posts/dc2dh-plant/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+      <article class="wcard" data-areas="enrg mod agent">
+        <div class="thumb"><img loading="lazy" src="art/dc2dh-skeleton.gif" alt="Data-center to district-heating digital twin operating loop"></div>
+        <div class="body">
+          <span class="source-badge">DC2DH Series &middot; Part 2</span>
+          <h3>Building a Digital Twin's Skeleton, End to End</h3>
+          <p class="summary">Putting the heat-recovery FMU into an operating loop with Modbus TCP and a web console, and defining the boundary between simulation and a connected digital twin.</p>
+          <a class="card-link" href="https://nouseng.co/posts/dc2dh-skeleton/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+      <article class="wcard" data-areas="enrg mod agent">
+        <div class="thumb"><img loading="lazy" src="art/dc2dh-data-backbone.png" alt="Digital twin event backbone with Redpanda and QuestDB"></div>
+        <div class="body">
+          <span class="source-badge">DC2DH Series &middot; Part 3</span>
+          <h3>A Digital Twin Needs a Memory</h3>
+          <p class="summary">Giving the operating simulation a durable history with versioned events in Redpanda and deduplicated records in QuestDB.</p>
+          <a class="card-link" href="https://nouseng.co/posts/dc2dh-data-backbone/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+      <article class="wcard" data-areas="ctrl enrg mod">
+        <div class="thumb"><img loading="lazy" src="art/dc2dh-rule-based-control.gif" alt="Rule-based controller operating the heat-recovery plant"></div>
+        <div class="body">
+          <span class="source-badge">DC2DH Series &middot; Part 4</span>
+          <h3>Rule-Based Control Without Competing Writers</h3>
+          <p class="summary">Adding a rule-based controller to the heat-recovery simulation, with explicit command ownership and a baseline for later optimization.</p>
+          <a class="card-link" href="https://nouseng.co/posts/dc2dh-rule-based-control/" target="_blank" rel="noopener">Read post &#8594;</a>
+        </div>
+      </article>
+
+        </div>
+      </details>
+
+      <details class="writing-group">
+        <summary>
+          <span class="group-head">
+            <span class="group-title">FOWT: Floating Offshore Wind</span>
+            <span class="group-desc">Mooring benchmarks, 6DOF FMU co-simulation, LLM agents, and pitch control &middot; nouseng.co</span>
+          </span>
+          <span class="group-meta"><span>4 posts</span><span class="group-toggle" aria-hidden="true"></span></span>
+        </summary>
+        <div class="writing-grid">
+
+      <article class="wcard" data-areas="enrg og mod">
+        <div class="thumb"><img loading="lazy" src="art/fowt-mooring.gif" alt="OC4 catenary mooring line simulation"></div>
         <div class="body">
           <span class="source-badge">FOWT Series &middot; Part 1</span>
           <h3>One Line. Four Models. Which One, and When?</h3>
-          <p class="summary">Benchmarking analytical catenary, FEM, Guyan MOR, and an MLP surrogate for floating-wind mooring forces on the OC4 DeepCwind semi-submersible &mdash; speed vs. fidelity, and where each breaks.</p>
+          <p class="summary">Benchmarking analytical catenary, FEM, Guyan MOR, and an MLP surrogate for floating-wind mooring forces on the OC4 DeepCwind semi-submersible: speed vs. fidelity, and where each breaks.</p>
           <a class="card-link" href="https://nouseng.co/posts/fowt-mooring-models-benchmark/" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/fowt-dynamic.gif" alt="6DOF floating wind turbine platform in motion"></div>
+      <article class="wcard" data-areas="enrg og dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/fowt-dynamic.gif" alt="6DOF floating wind turbine platform in motion"></div>
         <div class="body">
           <span class="source-badge">FOWT Series &middot; Part 2</span>
-          <h3>It Moves Now &mdash; Dynamic Mooring in 6DOF</h3>
+          <h3>It Moves Now: Dynamic Mooring in 6DOF</h3>
           <p class="summary">A full 6DOF Modelica MultiBody floating turbine exported as an FMU and driven from Python under combined wind and wave loading, comparing analytical catenary against the ONNX surrogate every step.</p>
           <a class="card-link" href="https://nouseng.co/posts/fowt-dynamic-mooring-6dof/" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/fowt-agent.gif" alt="LLM agent driving a FOWT co-simulation"></div>
+      <article class="wcard" data-areas="enrg og agent">
+        <div class="thumb"><img loading="lazy" src="art/fowt-agent.gif" alt="LLM agent driving a FOWT co-simulation"></div>
         <div class="body">
           <span class="source-badge">FOWT Series &middot; Part 3</span>
           <h3>Who Runs Your Simulation When You're Not a Simulation Engineer?</h3>
-          <p class="summary">Wrapping the FOWT co-simulation in three tools and handing them to an LLM &mdash; plain-language prompts run the real FMU, plot the result, and report whether the mooring held, on a free-tier model.</p>
+          <p class="summary">Wrapping the FOWT co-simulation in three tools and handing them to an LLM: plain-language prompts run the real FMU, plot the result, and report whether the mooring held, on a free-tier model.</p>
           <a class="card-link" href="https://nouseng.co/posts/fowt-agentic-simulation/" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/fowt-control.gif" alt="Gain-scheduled pitch controller on a floating wind turbine"></div>
+      <article class="wcard" data-areas="ctrl enrg og">
+        <div class="thumb"><img loading="lazy" src="art/fowt-control.gif" alt="Gain-scheduled pitch controller on a floating wind turbine"></div>
         <div class="body">
           <span class="source-badge">FOWT Series &middot; Part 4</span>
-          <h3>Pitch Damping, Mooring Reposition &mdash; Same Kind of Control?</h3>
-          <p class="summary">A gain-scheduled pitch PI (NREL ROSCO-style) closes the loop inside the FMU, while a SciPy solver only proposes new mooring lengths between runs &mdash; trims pitch below rated wind, makes it worse above.</p>
+          <h3>Pitch Damping, Mooring Reposition: Same Kind of Control?</h3>
+          <p class="summary">A gain-scheduled pitch PI (NREL ROSCO-style) closes the loop inside the FMU, while a SciPy solver only proposes new mooring lengths between runs, trimming pitch below rated wind and making it worse above.</p>
           <a class="card-link" href="https://nouseng.co/posts/fowt-active-control/" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/art-windturbine.png" alt="Wind turbine rotating machinery simulation"></div>
+        </div>
+      </details>
+
+      <details class="writing-group">
+        <summary>
+          <span class="group-head">
+            <span class="group-title">Wolfram Blog &amp; Community</span>
+            <span class="group-desc">Rotating machinery, EV battery BMS, nonlinear PDEs, orbital and civil mechanics</span>
+          </span>
+          <span class="group-meta"><span>11 posts</span><span class="group-toggle" aria-hidden="true"></span></span>
+        </summary>
+        <div class="writing-grid">
+
+      <article class="wcard" data-areas="enrg dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/art-windturbine.png" alt="Wind turbine rotating machinery simulation"></div>
         <div class="body">
           <span class="source-badge">Wolfram Blog &middot; 2024</span>
           <h3>Enhance Wind Turbine Design with the New Rotating Machinery Library</h3>
@@ -173,8 +363,8 @@
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/art-bowling.png" alt="Bowling ball trajectory simulation"></div>
+      <article class="wcard" data-areas="dyn">
+        <div class="thumb"><img loading="lazy" src="art/art-bowling.png" alt="Bowling ball trajectory simulation"></div>
         <div class="body">
           <span class="source-badge">Wolfram Blog &middot; 2022</span>
           <h3>Bowl a Strike with System Modeler</h3>
@@ -183,38 +373,38 @@
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/EVwControl.png" alt="EV battery temperature control model"></div>
+      <article class="wcard" data-areas="ctrl enrg mod">
+        <div class="thumb"><img loading="lazy" src="art/EVwControl.png" alt="EV battery temperature control model"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
-          <h3>EV Battery Management &mdash; Temperature Control</h3>
+          <h3>EV Battery Management: Temperature Control</h3>
           <p class="summary">Modeling and simulation of BMS thermal control strategies for EV battery packs.</p>
           <a class="card-link" href="https://community.wolfram.com/groups/-/m/t/3308846" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/BatteryImage.png" alt="EV battery measurement model"></div>
+      <article class="wcard" data-areas="ctrl enrg">
+        <div class="thumb"><img loading="lazy" src="art/BatteryImage.png" alt="EV battery measurement model"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
-          <h3>EV Battery Management &mdash; Measurement Uncertainties</h3>
+          <h3>EV Battery Management: Measurement Uncertainties</h3>
           <p class="summary">Quantifying and propagating measurement uncertainties in EV battery state estimation.</p>
           <a class="card-link" href="https://community.wolfram.com/groups/-/m/t/3234411" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/BatteryThermal.png" alt="EV battery thermal dynamics model"></div>
+      <article class="wcard" data-areas="enrg mod">
+        <div class="thumb"><img loading="lazy" src="art/BatteryThermal.png" alt="EV battery thermal dynamics model"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
-          <h3>EV Battery Management &mdash; Thermal Dynamics</h3>
+          <h3>EV Battery Management: Thermal Dynamics</h3>
           <p class="summary">Coupled thermal-electrical dynamics of lithium-ion cells under real drive cycles.</p>
           <a class="card-link" href="https://community.wolfram.com/groups/-/m/t/3202678" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/art-hohmann.gif" alt="Hohmann transfer orbital mechanics simulation"></div>
+      <article class="wcard" data-areas="dyn">
+        <div class="thumb"><img loading="lazy" src="art/art-hohmann.gif" alt="Hohmann transfer orbital mechanics simulation"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
           <h3>Mastering the Hohmann Transfer</h3>
@@ -223,8 +413,8 @@
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/art-pde.jpg" alt="Nonlinear PDE model visualization"></div>
+      <article class="wcard" data-areas="mod">
+        <div class="thumb"><img loading="lazy" src="art/art-pde.jpg" alt="Nonlinear PDE model visualization"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
           <h3>Simplifying the Complexity of Nonlinear PDE Models</h3>
@@ -233,45 +423,48 @@
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/art-jibcrane.gif" alt="Jib crane PDE and controller dynamics simulation"></div>
+      <article class="wcard" data-areas="ctrl dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/art-jibcrane.gif" alt="Jib crane PDE and controller dynamics simulation"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
-          <h3>High-Fidelity PDE Models &mdash; Jib Crane Mechanics with Control</h3>
+          <h3>High-Fidelity PDE Models: Jib Crane Mechanics with Control</h3>
           <p class="summary">Multi-domain PDE model coupling structural mechanics and feedback control in a jib crane system.</p>
           <a class="card-link" href="https://community.wolfram.com/groups/-/m/t/3051267" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/art-roomheating.png" alt="FEM room heating simulation"></div>
+      <article class="wcard" data-areas="enrg mod">
+        <div class="thumb"><img loading="lazy" src="art/art-roomheating.png" alt="FEM room heating simulation"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
-          <h3>Room Heating Dynamics &mdash; Bridging System Modeling with FEA</h3>
+          <h3>Room Heating Dynamics: Bridging System Modeling with FEA</h3>
           <p class="summary">Integrating finite element analysis with system-level modeling for HVAC thermal simulation.</p>
           <a class="card-link" href="https://community.wolfram.com/groups/-/m/t/2985428" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/art-civil.gif" alt="Truss structure and crane mechanics simulation"></div>
+      <article class="wcard" data-areas="dyn mod">
+        <div class="thumb"><img loading="lazy" src="art/art-civil.gif" alt="Truss structure and crane mechanics simulation"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
           <h3>Exploring Civil Structure Modeling</h3>
-          <p class="summary">Dynamic simulation of truss structures and crane mechanics &mdash; studying deflections, stresses, and force response under load.</p>
+          <p class="summary">Dynamic simulation of truss structures and crane mechanics, studying deflections, stresses, and force response under load.</p>
           <a class="card-link" href="https://community.wolfram.com/groups/-/m/t/2887842" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
 
-      <article class="wcard">
-        <div class="thumb"><img src="art/art-earthquake.gif" alt="Earthquake-resistant building seismic response simulation"></div>
+      <article class="wcard" data-areas="ctrl dyn">
+        <div class="thumb"><img loading="lazy" src="art/art-earthquake.gif" alt="Earthquake-resistant building seismic response simulation"></div>
         <div class="body">
           <span class="source-badge">Wolfram Community</span>
-          <h3>Why Buildings Collapse &mdash; and How to Design Against It</h3>
+          <h3>Why Buildings Collapse, and How to Design Against It</h3>
           <p class="summary">Seismic response modeling and control strategies for earthquake-resistant structural design.</p>
           <a class="card-link" href="https://community.wolfram.com/groups/-/m/t/2850465" target="_blank" rel="noopener">Read post &#8594;</a>
         </div>
       </article>
+
+        </div>
+      </details>
 
     </div>
   </div>
@@ -285,8 +478,8 @@
       <h2>Academic rigor, industrial application</h2>
     </div>
     <div class="about-text">
-      <p>Vedat Senol is a modeling expert &mdash; a mechanical and civil engineer with a Ph.D. As an independent consultant, he builds multidomain models and simulations of complex physical systems, predicting how they behave and fail before hardware is built, across control, energy, oil &amp; gas, and dynamic systems.</p>
-      <p>His work couples structural, thermal, and control physics in a single multidomain model using Modelica and finite element methods &mdash; turning expensive, high-stakes design questions into simulations that answer them first.</p>
+      <p>Vedat Senol is a modeling expert, a mechanical and civil engineer with a Ph.D. As an independent consultant, he builds multidomain models and simulations of complex physical systems, predicting how they behave and fail before hardware is built, across control, energy, oil &amp; gas, and dynamic systems.</p>
+      <p>His work couples structural, thermal, and control physics in a single multidomain model using Modelica and finite element methods, turning expensive, high-stakes design questions into simulations that answer them first.</p>
     </div>
   </div>
 </section>
@@ -305,11 +498,11 @@
 </section>
 
 <footer>
-  <p>&copy; 2026 Vedat Senol &mdash; Independent Consultant</p>
+  <p>&copy; 2026 Vedat Senol - Independent Consultant</p>
 </footer>
 
 <script>
-  // ponytail: minimal mobile nav toggle, no framework needed
+  // ponytail: minimal mobile nav toggle and expertise area filter
   const btn = document.querySelector('.nav-toggle');
   const menu = document.getElementById('nav-menu');
   btn.addEventListener('click', () => {
@@ -321,6 +514,36 @@
     btn.setAttribute('aria-expanded', 'false');
     menu.classList.remove('open');
   }));
+
+  const filterBtns = document.querySelectorAll('.area-btn');
+  const groups = Array.from(document.querySelectorAll('.writing-group'));
+  const defaultOpen = groups.map(g => g.hasAttribute('open'));
+
+  function setArea(area) {
+    filterBtns.forEach(b => {
+      const active = b.dataset.area === area;
+      b.classList.toggle('active', active);
+      b.setAttribute('aria-pressed', String(active));
+    });
+    groups.forEach((group, idx) => {
+      const cards = Array.from(group.querySelectorAll('.wcard'));
+      let shown = 0;
+      cards.forEach(card => {
+        const match = area === 'all' || card.dataset.areas.split(' ').includes(area);
+        card.hidden = !match;
+        if (match) shown += 1;
+      });
+      group.hidden = shown === 0;
+      group.open = area === 'all' ? defaultOpen[idx] : shown > 0;
+      const countEl = group.querySelector('.group-meta span:first-child');
+      if (countEl) countEl.textContent = `${shown} ${shown === 1 ? 'post' : 'posts'}`;
+    });
+  }
+
+  filterBtns.forEach(b => b.addEventListener('click', () => setArea(b.dataset.area)));
+  document.querySelectorAll('.xcard[data-area]').forEach(card => {
+    card.addEventListener('click', () => setArea(card.dataset.area));
+  });
 </script>
 
 </body>
